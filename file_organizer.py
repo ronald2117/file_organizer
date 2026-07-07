@@ -27,6 +27,6 @@ for file in DOWNLOADS.iterdir():
     if suffix in FOLDERS:
         try:
             shutil.move(str(file), str(FOLDERS[suffix] / file.name))
-            print(f"{file.name} is moved to {FOLDERS[suffix].name})
+            print(f"{file.name} is moved to {FOLDERS[suffix].name}")
         except Exception as e:
             print(f"Error moving {file.name}: {e}")
